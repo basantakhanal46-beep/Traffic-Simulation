@@ -1,0 +1,4 @@
+traffic_signal_simulation
+*.o
+a.out
+*.exe
